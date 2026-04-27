@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorting Algorithm Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Sorting Visualizer</p>
+        <h1>Algorithm Animation Studio</h1>
+      </div>
+      <div class="toggle-row">
+        <button id="soundToggle" class="icon-btn" title="Toggle sound">🔊 Sound</button>
+        <button id="themeToggle" class="icon-btn" title="Toggle dark mode">🌙 Dark</button>
+      </div>
+    </header>
+
+    <section class="panel control-panel">
+      <div class="control-group">
+        <button id="newArrayBtn" class="primary-btn">Generate New Array</button>
+        <button id="bubbleSortBtn">Bubble Sort</button>
+        <button id="selectionSortBtn">Selection Sort</button>
+        <button id="insertionSortBtn">Insertion Sort</button>
+        <button id="mergeSortBtn">Merge Sort</button>
+        <button id="quickSortBtn">Quick Sort</button>
+      </div>
+
+      <div class="control-group">
+        <button id="prevStepBtn">◀ Previous Step</button>
+        <button id="playBtn" class="primary-btn">Play</button>
+        <button id="nextStepBtn">Next Step ▶</button>
+      </div>
+
+      <div class="slider-group">
+        <label for="speedSlider">Speed</label>
+        <input id="speedSlider" type="range" min="1" max="10" value="5" />
+        <span id="speedValue">5</span>
+      </div>
+    </section>
+
+    <section class="panel info-panel">
+      <div>
+        <div class="info-box">
+          <span class="info-label">Algorithm</span>
+          <strong id="currentAlgorithm">Bubble Sort</strong>
+        </div>
+        <div class="info-box">
+          <span class="info-label">Step</span>
+          <strong id="currentStep">0 / 0</strong>
+        </div>
+      </div>
+      <div class="complexity-grid">
+        <div class="complexity-card">
+          <span>Best</span>
+          <strong id="complexityBest">O(n)</strong>
+        </div>
+        <div class="complexity-card">
+          <span>Average</span>
+          <strong id="complexityAverage">O(n²)</strong>
+        </div>
+        <div class="complexity-card">
+          <span>Worst</span>
+          <strong id="complexityWorst">O(n²)</strong>
+        </div>
+      </div>
+    </section>
+
+    <main class="visualizer-shell">
+      <div id="barsContainer" class="bars-container"></div>
+      <p id="stepDescription" class="step-description">Use Next / Previous to move one step at a time and watch the sorting logic unfold.</p>
+    </main>
+
+    <section class="panel explanation-panel">
+      <div class="explanation-header">
+        <h2>Algorithm Overview</h2>
+        <span id="explanationTitle">Bubble Sort</span>
+      </div>
+      <p id="explanationText">Step through each comparison and swap. Bubble Sort repeatedly compares adjacent elements and pushes the largest value toward the end. It is easy to visualize with pair highlights.</p>
+      <ul id="explanationList" class="explanation-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
